@@ -90,14 +90,15 @@ A VS Code extension with developer-focused utilities that simplify coding workfl
 - Participant: **Smart India Hackathon**, **IIT Bombay e-Yantra 2025** and 3+ hackathons
  
 ## 📊 GitHub Stats
- 
-## 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=swara03965&show_icons=true&theme=radical&hide_border=true" height="180" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=swara03965&layout=compact&theme=radical&hide_border=true" height="180" />
 </p>
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=swara03965&layout=compact&theme=radical)
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=swara03965&layout=compact&theme=radical" alt="Top Languages" />
+</p>
  
 ---
  
