@@ -97,7 +97,7 @@ A VS Code extension with developer-focused utilities that simplify coding workfl
   <img src="https://github-readme-stats.vercel.app/api?username=swara03965&show_icons=true&theme=radical&hide_border=true" height="180" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=swara03965&layout=compact&theme=radical&hide_border=true" height="180" />
 </p>
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=radical)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=swara03965&layout=compact&theme=radical)
  
 ---
  
